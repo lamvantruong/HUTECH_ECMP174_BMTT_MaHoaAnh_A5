@@ -1,8 +1,7 @@
 """
 chaos_main.py - Mã hóa / giải mã ảnh bằng Logistic Map, ghi khóa vào sổ khóa CSV.
-Đồ án A5 - Thành viên 2.
 
-Cách chạy (đứng ở thư mục gốc DoAn_A5/):
+Cách chạy (đứng ở thư mục gốc):
     python chaos_main.py encrypt images/original/anh.png
         -> sinh khóa ngẫu nhiên riêng cho ảnh này,
            lưu ảnh mã thành images/encrypt/<uuid>.png,
@@ -14,7 +13,7 @@ Cách chạy (đứng ở thư mục gốc DoAn_A5/):
 
 Ảnh xám được giữ nguyên là ảnh xám; mọi loại ảnh khác (có nền trong suốt,
 ảnh bảng màu...) được chuyển sang ảnh màu RGB trước khi mã hóa.
-Các hàm encrypt_file, decrypt_file có thể gọi lại từ giao diện của TV4.
+Các hàm encrypt_file, decrypt_file có thể gọi lại từ giao diện.
 """
 
 import argparse
@@ -47,7 +46,7 @@ def append_key_row(keys_csv, row):
     """Ghi thêm 1 dòng vào sổ khóa. Chưa có file thì tạo mới kèm dòng tiêu đề."""
     is_new = not os.path.exists(keys_csv)
     os.makedirs(os.path.dirname(keys_csv) or ".", exist_ok=True)
-    # utf-8-sig: mở bằng Excel không lỗi font tiếng Việt (chỉ ghi ở đầu file khi tạo mới)
+    # utf-8-sig: mở bằng Excel không lỗi font tiếng Việt
     with open(keys_csv, "a", newline="", encoding="utf-8-sig" if is_new else "utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=CSV_COLUMNS)
         if is_new:

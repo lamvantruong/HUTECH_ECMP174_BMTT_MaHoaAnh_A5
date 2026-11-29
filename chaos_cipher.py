@@ -22,7 +22,9 @@ import struct
 
 import numpy as np
 
-SKIP = 1000          # số giá trị đầu của dãy hỗn loạn bị bỏ đi (đoạn "khởi động")
+SKIP = 1000          # Bỏ 1000 giá trị đầu: hai khóa gần nhau cho dãy gần trùng nhau ~50 bước đầu,
+                     # bỏ đoạn này để sai 1 chút khóa là cả dãy khóa đã khác hẳn (và không lộ x0, r)
+                     
 R_MIN = 3.99         # r nhỏ nhất cho phép
 R_MAX = 4.0          # r phải nhỏ hơn số này
 SCALE = 1e14         # nhân để lấy các chữ số ở xa sau dấu phẩy
@@ -45,7 +47,7 @@ def check_key(key):
 
 def generate_key():
     """Sinh ngẫu nhiên một khóa (x0, r) hợp lệ."""
-    rng = secrets.SystemRandom()   # bộ sinh số ngẫu nhiên dùng cho mục đích bảo mật
+    rng = secrets.SystemRandom()   # bộ sinh số ngẫu nhiên
     while True:
         x0 = rng.uniform(0.01, 0.99)
         r = R_MIN + (R_MAX - R_MIN) * rng.random()
