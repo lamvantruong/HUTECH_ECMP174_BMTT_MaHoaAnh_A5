@@ -1,0 +1,5 @@
+Algorithm,PSNR_SaltPepper_5%_dB,PSNR_Gaussian_s15_dB,PSNR_Crop_1_16_dB,PSNR_Crop_1_4_dB
+AES-CBC,13.83,8.62,19.86,14.83
+AES-CTR,21.6,16.8,19.72,14.12
+Logistic-Map,21.55,16.71,19.89,14.43
+Hybrid-Chaos (De xuat),13.26,8.67,20.32,14.45

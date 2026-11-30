@@ -1,0 +1,6 @@
+unzip DoAn_A5_ImageVideoEncryption.zip
+cd DoAn_A5
+pip install -r requirements.txt
+python tests/test_suite.py      # Chạy 7 Unit Tests kiểm chứng
+python experiments.py           # Sinh lại toàn bộ CSV và 6 biểu đồ PNG
+python main.py                  # Mở giao diện đồ họa Desktop GUI
