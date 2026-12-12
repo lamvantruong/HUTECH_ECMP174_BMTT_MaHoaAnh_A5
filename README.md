@@ -1,4 +1,5 @@
-# Đồ án Cuối kỳ Bảo mật Thông tin (ECMP174) - Nhóm A5 (HUTECH)
+# Đồ án Cuối kỳ Bảo mật Thông tin (ECMP174) - Nhóm A5
+**Trường Đại học Công nghệ TP.HCM (HUTECH) - Viện Đại học Mở HUTECH**
 ## Đề tài: Mã hóa ảnh và video: So sánh AES (ECB, CBC, CTR) và mã hóa dựa trên hệ hỗn loạn (Chaos)
 
 ### Thông tin nhóm thực hiện
@@ -46,5 +47,5 @@ DoAn_A5/
 
 ### Kết quả kiểm thử (Release Notes v1.0)
 - 7/7 Unit Tests đạt 100% (`MSE = 0.0`, `PSNR = inf` cho mọi chế độ AES, Chaos, ảnh chữ nhật, ảnh xám và Selective ROI).
-- Thuật toán cải tiến **Hybrid-Chaos** đạt `Entropy = 7.99897`, `Chi2 = 282.11` (< 293.25), `NPCR = 99.5946%`, `UACI = 33.5013%`, khắc phục hoàn toàn điểm yếu vi sai của Logistic Map thuần (`NPCR = 0.0005%`).
-- Tích hợp mã hóa video AES-CTR đạt tốc độ ~122 FPS (256x256) và mã hóa chọn lọc vùng ROI giảm ~75% thời gian xử lý.
+- Thuật toán cải tiến **Hybrid-Chaos** đạt `Entropy = 7.99916`, `Chi2 = 229.82` (< 293.25), `NPCR = 99.6017%`, `UACI = 33.4921%`, khắc phục hoàn toàn điểm yếu vi sai của Logistic Map thuần (`NPCR = 0.0005%`).
+- Tích hợp mã hóa video AES-CTR đạt tốc độ ~119 FPS (256x256) và mã hóa chọn lọc vùng ROI giảm ~75% thời gian xử lý.
