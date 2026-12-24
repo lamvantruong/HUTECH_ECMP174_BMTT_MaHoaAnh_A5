@@ -12,7 +12,7 @@
 
 ### Cấu trúc thư mục
 ```text
-DoAn_A5/
+SourceCodeDoAn_A5/
 ├── main.py                  # Giao diện đồ họa Tkinter (Desktop GUI)
 ├── aes_cipher.py            # AES-128/256 chế độ ECB, CBC, CTR (PyCryptodome / cryptography)
 ├── chaos_cipher.py          # Logistic Map, Arnold Cat Map và Hybrid-Chaos cải tiến
