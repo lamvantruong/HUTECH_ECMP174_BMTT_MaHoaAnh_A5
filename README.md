@@ -1,4 +1,4 @@
-# Đồ án Cuối kỳ Bảo mật Thông tin (ECMP174) - Nhóm A5
+# Đồ án Cuối kỳ Bảo mật Thông tin (ECMP174) - Nhóm 7
 **Trường Đại học Công nghệ TP.HCM (HUTECH) - Viện Đại học Mở HUTECH**
 ## Đề tài: Mã hóa ảnh và video: So sánh AES (ECB, CBC, CTR) và mã hóa dựa trên hệ hỗn loạn (Chaos)
 
